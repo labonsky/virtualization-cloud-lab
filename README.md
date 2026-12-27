@@ -4,7 +4,7 @@ Prepare the Debian 13 host for [OpenStack](https://github.com/labonsky/cloud-lab
 
 - Install the headless virtualization packages without APT recommendations.
 - Add the login user to `libvirt` for system VM management.
-- Create `~/.ssh/id_ed25519` without a passphrase for unattended guest access only if both key files are absent. Keep existing keys. Stop on an incomplete pair.
+- Create `~/.ssh/id_ed25519` without a passphrase for unattended guest access only if both key files are absent. Keep existing keys and compare their fingerprints. Restore an incomplete or mismatched pair from backup before retrying.
 - Leave lab networks and VM creation to `cloud-lab`.
 
 ## Install
